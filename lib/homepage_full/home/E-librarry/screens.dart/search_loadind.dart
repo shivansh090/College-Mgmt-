@@ -6,6 +6,7 @@ import 'package:flutter/src/foundation/key.dart';
 import 'package:flutter/src/widgets/framework.dart';
 import 'package:http/http.dart';
 
+const String apikey = "Your Api Key";
 class searchloading extends StatefulWidget {
   var text;
   searchloading({@required this.text});
@@ -26,7 +27,7 @@ class _searchloadingState extends State<searchloading> {
   void getdata() async {
     Response r = await get(
       Uri.parse(
-          "https://www.googleapis.com/books/v1/volumes?q=intitle:${widget.text}&maxResult=40&download=epub&orderBy=newest&key=AIzaSyAqxw3nnCxwNQXRmXb-ZFi8FTNyhz6kwGA"),
+          "https://www.googleapis.com/books/v1/volumes?q=intitle:${widget.text}&maxResult=40&download=epub&orderBy=newest&key=${apikey}"),
     );
 
     cp = jsonDecode(r.body);
