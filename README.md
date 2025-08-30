@@ -26,5 +26,3 @@ Conclusion
 Overall, E-Campus is a well-rounded college management app that provides features that are useful for students, teachers, and administrators. It provides an efficient way to manage academic activities and communication between students and faculty members.
 
 
-
-# College-Mgmt-
